@@ -1,0 +1,17 @@
+[
+  {"code": "tr", "area": 783562, "capital": {"en": "Ankara", "tr": "Ankara"}, "languages": {"en": "Turkish", "tr": "Türkçe"}},
+  {"code": "de", "area": 357022, "capital": {"en": "Berlin", "tr": "Berlin"}, "languages": {"en": "German", "tr": "Almanca"}},
+  {"code": "fr", "area": 551695, "capital": {"en": "Paris", "tr": "Paris"}, "languages": {"en": "French", "tr": "Fransızca"}},
+  {"code": "jp", "area": 377975, "capital": {"en": "Tokyo", "tr": "Tokyo"}, "languages": {"en": "Japanese", "tr": "Japonca"}},
+  {"code": "ca", "area": 9984670, "capital": {"en": "Ottawa", "tr": "Ottawa"}, "languages": {"en": "English, French", "tr": "İngilizce, Fransızca"}},
+  {"code": "br", "area": 8515767, "capital": {"en": "Brasília", "tr": "Brasília"}, "languages": {"en": "Portuguese", "tr": "Portekizce"}},
+  {"code": "in", "area": 3287263, "capital": {"en": "New Delhi", "tr": "Yeni Delhi"}, "languages": {"en": "Hindi, English", "tr": "Hintçe, İngilizce"}},
+  {"code": "cn", "area": 9596961, "capital": {"en": "Beijing", "tr": "Pekin"}, "languages": {"en": "Chinese", "tr": "Çince"}},
+  {"code": "us", "area": 9833520, "capital": {"en": "Washington, D.C.", "tr": "Washington D.C."}, "languages": {"en": "English", "tr": "İngilizce"}},
+  {"code": "ru", "area": 17098246, "capital": {"en": "Moscow", "tr": "Moskova"}, "languages": {"en": "Russian", "tr": "Rusça"}},
+  {"code": "gb", "area": 243610, "capital": {"en": "London", "tr": "Londra"}, "languages": {"en": "English", "tr": "İngilizce"}},
+  {"code": "it", "area": 301340, "capital": {"en": "Rome", "tr": "Roma"}, "languages": {"en": "Italian", "tr": "İtalyanca"}},
+  {"code": "es", "area": 505990, "capital": {"en": "Madrid", "tr": "Madrid"}, "languages": {"en": "Spanish", "tr": "İspanyolca"}},
+  {"code": "au", "area": 7692024, "capital": {"en": "Canberra", "tr": "Canberra"}, "languages": {"en": "English", "tr": "İngilizce"}},
+  {"code": "mx", "area": 1964375, "capital": {"en": "Mexico City", "tr": "Meksiko"}, "languages": {"en": "Spanish", "tr": "İspanyolca"}}
+]

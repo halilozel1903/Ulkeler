@@ -1,93 +1,31 @@
-# 🌍 Countries Explorer App
+# Countries (Ülkeler)
 
-Explore countries, their capitals, languages, and flags in a simple and modern Android app! 🇺🇳✨
+[![CI](https://github.com/halilozel1903/Ulkeler/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/Ulkeler/actions/workflows/ci.yml)
 
----
+An Android app with the capital, languages, area and flag of 15 countries, in English and Turkish. Written in Kotlin with Jetpack Compose.
 
-## ✨ Features
+## Screenshots
 
-- 🌐 Loads flag images dynamically using Glide
-- 📄 Local JSON parsing with Gson
-- 💬 Displays country name, capital, spoken language, and area
-- 📱 Compatible with Android 7.0+ (API 24+)
-- 📦 Written in Kotlin with ViewBinding & Parcelable
+| English | Turkish | A country |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/countries.png" width="220" alt="English"> | <img src="docs/screenshots/countries-tr.png" width="220" alt="Turkish"> | <img src="docs/screenshots/country.png" width="220" alt="A country"> |
 
----
+## Features
 
-## 📸 Screenshots
+- Search by country or capital. It follows the rules of the language, so `İ` finds `i` in Turkish
+- English and Turkish, chosen by the language of the phone. The names of the countries come from Android itself
+- Flags from [flagcdn.com](https://flagcdn.com)
 
-<table>
-  <tr>
-    <td align="center">
-      <b>Main Screen</b><br>
-      <img src="screenshots/screenshot_detail_1.png" width="400"/>
-    </td>
-    <td align="center">
-      <b>Main Screen (Scroll)</b><br>
-      <img src="screenshots/screenshot_detail_2.png" width="400"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>Detail: Japan</b><br>
-      <img src="screenshots/screenshot_list_1.png" width="300"/>
-    </td>
-    <td align="center">
-      <b>Detail: Turkey</b><br>
-      <img src="screenshots/screenshot_list_2.png" width="300"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <b>Detail: United Kingdom</b><br>
-      <img src="screenshots/screenshot_detail_3.png" width="300"/>
-    </td>
-  </tr>
-</table>
+## How it is built
 
+The countries are in [`countries.json`](app/src/main/assets/countries.json), which is read with kotlinx.serialization. To add one, add a line with its two-letter code. The model and the search are in [`Country`](app/src/main/java/com/halil/ozel/ulkeler/Country.kt), the two screens in [`MainActivity`](app/src/main/java/com/halil/ozel/ulkeler/MainActivity.kt), and Coil loads the flags.
 
----
+## Run it
 
-## 📂 JSON Sample
+Open the project in a current Android Studio and run the `app` configuration, or build it from the command line with JDK 21:
 
-```json
-{
-  "adi": "Japonya",
-  "baskent": "Tokyo",
-  "yuzolcumu": 377975.0,
-  "dil": "Japonca",
-  "bayrakKodu": "jp"
-}
+```bash
+git clone https://github.com/halilozel1903/Ulkeler.git
+cd Ulkeler
+./gradlew installDebug
 ```
-
----
-
-## 🚀 Tech Stack
-
-- Kotlin 🟣
-- ViewBinding 🧩
-- Glide 📷
-- Gson 🔄
-
----
-
-## 🧪 How to Use
-
-1. Clone the repo
-2. Open with Android Studio
-3. Make sure internet permission is enabled:
-
-```xml
-
-<uses-permission android:name="android.permission.INTERNET" />
-```
-
-4. Run on a device or emulator
-
----
-
-## 🧡 Author
-
-Built with 💚 by [@halilozel1903](https://github.com/halilozel1903)
-
----
