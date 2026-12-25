@@ -6,7 +6,9 @@ An Android app with the capital, languages, area and flag of 15 countries, in En
 
 ## Screenshots
 
-<!-- shots -->
+| English | Turkish | A country |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/countries.png" width="220" alt="English"> | <img src="docs/screenshots/countries-tr.png" width="220" alt="Turkish"> | <img src="docs/screenshots/country.png" width="220" alt="A country"> |
 
 ## Features
 
