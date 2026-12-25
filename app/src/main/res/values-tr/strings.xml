@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ülkeler</string>
+    <string name="search">Ülke veya başkent ara</string>
+    <string name="all_countries">Tüm ülkeler</string>
+    <string name="capital">Başkent</string>
+    <string name="languages">Diller</string>
+    <string name="area">Yüzölçümü</string>
+    <string name="square_kilometers">%1$s km²</string>
+</resources>
